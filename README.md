@@ -1,28 +1,31 @@
 # Seongyeon Oh
 
-Independent software builder focused on **privacy-first browser utilities**, **client-side WebAssembly document parsers**, and **workflow automation**.
+Independent software builder focused on **privacy-first browser utilities**, **client-side WebAssembly document parsers**, and **AI security tooling**.
 
 ---
 
-## Featured Product
+## Featured Software Suite (100% Local Browser Execution)
 
-### [VaultSheet — 100% Local PDF Statement & Invoice Converter](https://vaultsheet-ibs.pages.dev/)
+### 1. [VaultSheet — Local PDF Bank Statement & Invoice Converter](https://vaultsheet-ibs.pages.dev/)
 
-A client-side financial document parser that extracts transactions from PDF bank statements and vendor invoices directly inside browser memory (WebAssembly / PDF.js) with zero file uploads.
+Extracts transactions from PDF bank statements and vendor invoices directly inside browser memory (WebAssembly / PDF.js) with zero file uploads and mathematical running-balance reconciliation.
 
 - **Live Web App**: [https://vaultsheet-ibs.pages.dev/](https://vaultsheet-ibs.pages.dev/)
 - **Supported Bank & Format Directory (72 Presets)**: [https://vaultsheet-ibs.pages.dev/convert/](https://vaultsheet-ibs.pages.dev/convert/)
 - **Competitor Comparisons (ProperSoft, MoneyThumb, DocuClipper Alternatives)**: [https://vaultsheet-ibs.pages.dev/alternatives/](https://vaultsheet-ibs.pages.dev/alternatives/)
-- **Core Capabilities**:
-  - Coordinate-aware transaction table reconstruction across multi-page PDFs
-  - Mathematical running-balance verification (`Opening + Credits - Debits = Closing`)
-  - Direct exports for **QuickBooks Online (`.QBO` Web Connect & 4-Column CSV)**, **Xero Bank CSV**, **Standard UTF-8 CSV**, and **Multi-Sheet Excel (`.XLSX`)**
-- **Popular Presets**:
-  - [Chase PDF Statement to QuickBooks (.QBO)](https://vaultsheet-ibs.pages.dev/convert/chase-statement-pdf-to-quickbooks-qbo/)
-  - [Bank of America PDF to CSV](https://vaultsheet-ibs.pages.dev/convert/bank-of-america-statement-pdf-to-csv/)
-  - [Wells Fargo PDF to Xero CSV](https://vaultsheet-ibs.pages.dev/convert/wells-fargo-statement-pdf-to-xero/)
-  - [Wise Multi-Currency PDF to Xero](https://vaultsheet-ibs.pages.dev/convert/wise-statement-pdf-to-xero/)
-  - [Shinhan Bank (신한은행) PDF to Excel](https://vaultsheet-ibs.pages.dev/convert/shinhan-bank-statement-pdf-to-excel/)
+
+---
+
+### 2. [VaultMask — Reversible Local PII & Secret Redactor for AI Prompts](https://vaultmask.pages.dev/)
+
+Tokenizes sensitive client names, emails, SSNs, IBANs, and live API secrets (`sk_live_...`, `AKIA...`, JWTs) into consistent `{{TOKENS}}` inside browser RAM before prompting ChatGPT, Claude, or Gemini—then restores original values in the AI's reply in one click.
+
+- **Live Redaction Studio**: [https://vaultmask.pages.dev/](https://vaultmask.pages.dev/)
+- **AI Compliance & DevSecOps Presets (80 Guides)**: [https://vaultmask.pages.dev/use-cases/](https://vaultmask.pages.dev/use-cases/)
+  - [Redact Legal Contracts & NDAs for Claude](https://vaultmask.pages.dev/use-cases/redact-legal-contracts-for-claude/)
+  - [Redact .env Files & API Keys for ChatGPT](https://vaultmask.pages.dev/use-cases/redact-env-and-api-keys-for-chatgpt/)
+  - [Redact SQL Dumps & Database Rows for ChatGPT](https://vaultmask.pages.dev/use-cases/redact-sql-dumps-and-queries-for-chatgpt/)
+  - [Redact GDPR EU Personal Data Locally](https://vaultmask.pages.dev/use-cases/redact-gdpr-eu-personal-data-for-chatgpt/)
 
 ---
 
