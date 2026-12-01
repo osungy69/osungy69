@@ -12,6 +12,7 @@ A client-side financial document parser that extracts transactions from PDF bank
 
 - **Live Web App**: [https://vaultsheet-ibs.pages.dev/](https://vaultsheet-ibs.pages.dev/)
 - **Supported Bank & Format Directory (72 Presets)**: [https://vaultsheet-ibs.pages.dev/convert/](https://vaultsheet-ibs.pages.dev/convert/)
+- **Competitor Comparisons (ProperSoft, MoneyThumb, DocuClipper Alternatives)**: [https://vaultsheet-ibs.pages.dev/alternatives/](https://vaultsheet-ibs.pages.dev/alternatives/)
 - **Core Capabilities**:
   - Coordinate-aware transaction table reconstruction across multi-page PDFs
   - Mathematical running-balance verification (`Opening + Credits - Debits = Closing`)
